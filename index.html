@@ -82,9 +82,6 @@ input[type=search]:focus-visible,button:focus-visible,a:focus-visible{outline:2p
 .note{font-size:12px;color:var(--mute);margin:-4px 0 10px}
 .row{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .read{display:inline-flex;align-items:center;white-space:nowrap;flex:none;min-height:40px;padding:0 14px;border-radius:99px;background:var(--c);color:#fff!important;text-decoration:none;font-weight:600;font-size:14px}
-.nav{display:flex;gap:4px;flex:none}
-.nav button{display:grid;place-items:center;padding:0;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-size:16px}
-.nav button:disabled{opacity:.3;cursor:default}
 .x{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:rgba(0,0,0,.5);color:#fff;font:20px/30px Inter,sans-serif;cursor:pointer;padding:0}
 .status{position:absolute;z-index:500;left:50%;top:14px;transform:translateX(-50%);background:var(--bg);color:var(--mute);padding:6px 14px;border-radius:99px;font-size:13px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
 .mapwrap{position:relative;height:100%}
@@ -106,7 +103,7 @@ body{overflow:auto}
 .card p{font-size:13.5px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .note{display:none}
 .read{min-height:36px;padding:0 12px;font-size:13px}
-.nav button{width:32px;height:32px}
+
 }
 @media(prefers-reduced-motion:reduce){.pin{transition:none}}
 </style>
@@ -139,7 +136,6 @@ const NOTE={approx:"Approximate location: the post doesn't name an exact spot.",
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=d=>{const [y,m,dd]=d.split("-").map(Number);return new Date(y,m-1,dd).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})};
 POSTS.forEach((p,i)=>{p.i=i;p.y=+p.d.slice(0,4)});
-const byDate=[...POSTS].sort((a,b)=>a.d<b.d?-1:1);
 const YEARS=[];for(let y=2015;y<=2026;y++)YEARS.push(y);
 const state={q:"",themes:new Set(Object.keys(THEMES)),years:new Set(YEARS)};
 
@@ -172,14 +168,13 @@ function show(i,anchor){const p=POSTS[i];info.setContent(card(p));
 
 function visible(p){if(!state.themes.has(p.theme)||!state.years.has(p.y))return false;
  if(!state.q)return true;const q=state.q;return (p.t+" "+p.place+" "+p.s).toLowerCase().includes(q)}
-function card(p){const th=THEMES[p.theme],vis=byDate.filter(visible),k=vis.indexOf(p);
+function card(p){const th=THEMES[p.theme];
  const c=document.createElement("div");c.className="card";c.style.setProperty("--c",th.c);
  c.innerHTML=`<button type="button" class="x" aria-label="Close">×</button>`+(p.img?`<img src="${esc(p.img)}?w=600&h=340&crop=1" alt="" loading="lazy">`:`<div class="ph">${esc(p.place.split(/[,·→]/)[0])}</div>`)+
  `<div class="cb"><div class="meta"><span class="tag">${th.n}</span><span>${fmt(p.d)}</span></div>
  <h2>${esc(p.t)}</h2><div class="meta"><span>📍 ${esc(p.place)}</span></div><p>${esc(p.s)}</p>${NOTE[p.prec]?`<div class="note">${NOTE[p.prec]}</div>`:""}
- <div class="row"><a class="read" href="${esc(p.u)}" target="_blank" rel="noopener">${innerWidth<=760?"Read post →":"Read the full post →"}</a>
- <div class="nav"><button type="button" aria-label="Older post" ${k<=0?"disabled":""} data-go="${k>0?vis[k-1].i:""}">‹</button><button type="button" aria-label="Newer post" ${k<0||k>=vis.length-1?"disabled":""} data-go="${k>=0&&k<vis.length-1?vis[k+1].i:""}">›</button></div></div></div>`;
- c.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>b.dataset.go!==""&&open(+b.dataset.go));
+ <div class="row"><a class="read" href="${esc(p.u)}" target="_blank" rel="noopener">Read the full post →</a>
+</div></div>`;
  c.querySelector(".x").onclick=()=>{info.close();setActive(-1)};
  return c}
 function open(i){if(!map)return;const p=POSTS[i];info.close();
