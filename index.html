@@ -147,7 +147,7 @@ const state={q:"",themes:new Set(Object.keys(THEMES)),years:new Set(YEARS)};
 
 // Optional: paste a Mapbox public token here to use Mapbox's Outdoors map instead of the free OpenFreeMap map.
 const MAPBOX_TOKEN="";
-const map=L.map("map",{worldCopyJump:true,zoomSnap:.5,minZoom:2,maxZoom:18});
+const map=L.map("map",{worldCopyJump:true,zoomSnap:.25,minZoom:0,maxZoom:18});
 map.attributionControl.setPrefix(false);
 const dark=matchMedia("(prefers-color-scheme: dark)").matches;
 if(MAPBOX_TOKEN){
@@ -198,9 +198,9 @@ years.onclick=e=>{const b=e.target.closest(".yr");if(!b)return;const y=+b.datase
 document.getElementById("allyrs").onclick=()=>{state.years=new Set(YEARS);render();fitVisible()};
 let t;document.getElementById("q").oninput=e=>{clearTimeout(t);t=setTimeout(()=>{state.q=e.target.value.trim().toLowerCase();render();fitVisible()},150)};
 list.onclick=e=>{const b=e.target.closest(".item");if(b){open(+b.dataset.i);if(window.innerWidth<=760)document.querySelector(".mapwrap").scrollIntoView({behavior:"smooth"})}};
-function fitVisible(){const v=POSTS.filter(visible);if(v.length)map.fitBounds(L.latLngBounds(v.map(p=>[p.lat,p.lng])),{padding:[50,50],maxZoom:8})}
+function fitVisible(){const v=POSTS.filter(visible);if(v.length)map.fitBounds(L.latLngBounds(v.map(p=>[p.lat,p.lng])),{paddingTopLeft:[24,48],paddingBottomRight:[24,16],maxZoom:8})}
 render();
-map.fitBounds([[33,-12],[64,32]]);
+fitVisible();addEventListener("load",()=>{map.invalidateSize();fitVisible()});
 
 }
 </script>
