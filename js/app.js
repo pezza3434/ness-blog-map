@@ -1,7 +1,7 @@
 import { ACTIVITIES, findActivities } from "./activities.js";
 import { THEMES } from "./config.js";
 import { fitVisible, loadMap, openPost, updateMarkers } from "./map.js";
-import { filters, FIRST_YEAR, inActiveTheme, isVisible, LAST_YEAR, POSTS } from "./posts.js";
+import { filters, inActiveTheme, isVisible, POSTS } from "./posts.js";
 import { escapeHtml } from "./utils.js";
 
 const $ = (id) => document.getElementById(id);
@@ -11,8 +11,6 @@ let activeId = -1;
 function render() {
   const visible = POSTS.filter(isVisible);
   updateMarkers();
-  $("count").textContent =
-    visible.length === POSTS.length ? POSTS.length : `${visible.length} of ${POSTS.length}`;
   renderThemes();
   renderActivities();
   renderList(visible);
@@ -103,6 +101,5 @@ $("list").onclick = (event) => {
   if (isPhone()) document.querySelector(".mapwrap").scrollIntoView({ behavior: "smooth" });
 };
 
-$("span").textContent = `${FIRST_YEAR} to ${LAST_YEAR}`;
 render();
 loadMap(setActive);

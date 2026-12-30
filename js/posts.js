@@ -14,10 +14,6 @@ export const POSTS = (await response.json()).map((post, id) => ({
   mainTheme: post.itinerary ? "itinerary" : post.theme,
 }));
 
-const years = POSTS.map((p) => p.year);
-export const FIRST_YEAR = Math.min(...years);
-export const LAST_YEAR = Math.max(...years);
-
 export const filters = {
   query: "",
   themes: new Set(Object.keys(THEMES)),

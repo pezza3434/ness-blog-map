@@ -27,6 +27,8 @@ function initMap() {
     zoom: 2,
     isFractionalZoomEnabled: true,
     colorScheme: "LIGHT",
+    // The sea colour, so no grey shows where the world ends on tall phone screens.
+    backgroundColor: "#58cee4",
     disableDefaultUI: true,
     zoomControl: true,
     clickableIcons: false,

@@ -3,7 +3,7 @@
    PICTURE the map itself, full height; pins clustered, postcard popups with photo
    COLOUR sea blue field, warm sand land, green (trips), deep blue (on the water), red (itineraries)
    TYPE DM Serif Display + Inter
-   LAYOUT laptop: 380px journal sidebar left, map fills the rest; phone: title strip, map 55%, list below */
+   LAYOUT laptop: 380px journal sidebar left, map fills the rest; phone: map 62%, filters and list below */
 :root{color-scheme:only light;
 --bg:#ffffff;--ink:#14212c;--mute:#5a6a76;
 --line:#e3e8ec;--soft:#f3f6f8;
@@ -14,11 +14,7 @@ html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow:hidden}
 .app{display:grid;grid-template-columns:380px minmax(0,1fr);height:100%}
 aside{display:flex;flex-direction:column;border-right:1px solid var(--line);background:var(--bg);overflow:hidden}
-.head{padding:20px 20px 14px}
-h1{font:400 34px/1.05 "DM Serif Display",Georgia,serif;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
-.sub{color:var(--mute);margin:0;font-size:14px}
-.sub a{color:inherit}
-.ctl{padding:0 20px 12px;display:grid;gap:10px;border-bottom:1px solid var(--line)}
+.ctl{padding:20px 20px 12px;display:grid;gap:10px;border-bottom:1px solid var(--line)}
 input[type=search]{width:100%;font:16px Inter,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--ink)}
 input[type=search]:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--water);outline-offset:2px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
@@ -72,10 +68,9 @@ input[type=search]:focus-visible,button:focus-visible,a:focus-visible{outline:2p
 @media(max-width:760px){
 .app{grid-template-columns:1fr;grid-template-rows:auto 52vh minmax(0,1fr)}
 aside{display:contents}
-.head{padding:14px 16px 10px;order:1}.head h1{font-size:28px}
-.mapwrap{order:2}
-.ctl{order:3;padding:10px 16px}
-.list{order:4}
+.mapwrap{order:1}
+.ctl{order:2;padding:10px 16px}
+.list{order:3}
 .app{display:flex;flex-direction:column;overflow-y:auto}
 .mapwrap{flex:none;height:62vh;height:62svh}
 .list{flex:none;overflow:visible}
