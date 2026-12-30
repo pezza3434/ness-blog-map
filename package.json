@@ -1,0 +1,9 @@
+{
+  "name": "ness-blog-map",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8766",
+    "check": "node scripts/check-posts.mjs"
+  }
+}

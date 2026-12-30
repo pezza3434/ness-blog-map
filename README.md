@@ -2,9 +2,47 @@
 
 An interactive map of every post on [vanessadyson.com](https://vanessadyson.com/). Each post is a pin; click it for a photo, a short summary and a link to the full post.
 
-Single static `index.html` on Google Maps (vector map, Advanced Markers, `@googlemaps/markerclusterer`). Post data is the `POSTS` array in the script.
+Live at https://pezza3434.github.io/ness-blog-map/
 
-`GMAPS_KEY` and `MAP_ID` live near the top of the script. The key is public by design and restricted in Google Cloud to `https://pezza3434.github.io/*` and `http://localhost:8766/*`; add any new domain there before using it.
+## Running it
+
+```bash
+npm start
+```
+
+Then open http://localhost:8766. There is nothing to install and no build step: it is plain HTML, CSS and JavaScript modules. Keep port 8766, because the Google Maps key only accepts that one locally.
+
+## Layout
+
+| Path | What it is |
+|---|---|
+| `index.html` | Page markup and link preview tags |
+| `css/style.css` | All styling, light and dark |
+| `data/posts.json` | Every post: location, summary, theme |
+| `js/config.js` | Google Maps key, Map ID, themes |
+| `js/posts.js` | Loads the posts; search and filter state |
+| `js/map.js` | Google map, pins, clusters |
+| `js/card.js` | The card that opens on a pin |
+| `js/app.js` | Side list, filters, and start-up |
+| `scripts/check-posts.mjs` | Checks the post data |
 
 ## Adding a post
-Add an object to `POSTS`: `t` title, `u` URL, `d` date (YYYY-MM-DD), `img` featured image URL, `place`, `lat`, `lng`, `prec` (exact/area/approx/home), `theme` (travel/water/life), `s` summary.
+
+Add an object to `data/posts.json`:
+
+| Field | Value |
+|---|---|
+| `title`, `url`, `summary`, `place` | Text |
+| `date` | `YYYY-MM-DD` |
+| `image` | Featured image URL, or empty for a coloured panel |
+| `lat`, `lng` | Coordinates |
+| `precision` | `exact`, `area`, `approx` or `home` |
+| `theme` | `travel`, `water` or `life` |
+
+Update the post count in the `og:description` tag in `index.html`, then run `npm run check`. The same check runs on GitHub for every pull request and every push to `main`.
+
+## Deploying
+
+GitHub Pages serves the `main` branch as it is, about a minute after each push.
+
+The Maps key is public by design and restricted in Google Cloud to `https://pezza3434.github.io/*` and `http://localhost:8766/*`. Add any new domain there before using it.
