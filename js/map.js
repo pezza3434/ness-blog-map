@@ -26,7 +26,7 @@ function initMap() {
     center: { lat: 30, lng: 20 },
     zoom: 2,
     isFractionalZoomEnabled: true,
-    colorScheme: "FOLLOW_SYSTEM",
+    colorScheme: "LIGHT",
     disableDefaultUI: true,
     zoomControl: true,
     clickableIcons: false,

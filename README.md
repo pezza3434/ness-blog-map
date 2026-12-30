@@ -17,7 +17,7 @@ Then open http://localhost:8766. There is nothing to install and no build step: 
 | Path | What it is |
 |---|---|
 | `index.html` | Page markup and link preview tags |
-| `css/style.css` | All styling, light and dark |
+| `css/style.css` | All styling (always light) |
 | `data/posts.json` | Every post: location, summary, theme |
 | `js/config.js` | Google Maps key, Map ID, themes |
 | `js/posts.js` | Loads the posts; search and filter state |

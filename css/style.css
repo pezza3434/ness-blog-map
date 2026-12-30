@@ -4,12 +4,11 @@
    COLOUR sea blue field, warm sand land, coral (trips), deep blue (on the water), pink (life & home)
    TYPE DM Serif Display + Inter
    LAYOUT laptop: 380px journal sidebar left, map fills the rest; phone: title strip, map 55%, list below */
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#101a24);--ink:light-dark(#14212c,#e9eef2);--mute:light-dark(#5a6a76,#9fb0bd);
---line:light-dark(#e3e8ec,#24323f);--soft:light-dark(#f3f6f8,#17232f);
---sea:light-dark(#a9d3e3,#0c2536);--land:light-dark(#f7efdf,#2a4560);--border:light-dark(#d9c9a8,#2f4a60);
+:root{color-scheme:only light;
+--bg:#ffffff;--ink:#14212c;--mute:#5a6a76;
+--line:#e3e8ec;--soft:#f3f6f8;
+--sea:#a9d3e3;--land:#f7efdf;--border:#d9c9a8;
 --trip:#ef4b3a;--water:#1662d6;--life:#d23f8c}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow:hidden}
