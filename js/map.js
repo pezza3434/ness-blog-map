@@ -49,7 +49,7 @@ function createMarker(post) {
   const marker = new google.maps.marker.AdvancedMarkerElement({
     position: { lat: post.lat, lng: post.lng },
     content: elementFrom(
-      `<svg class="pin" viewBox="0 0 26 34"><path d="M13 33s11-11.2 11-19.5C24 6.6 19.1 2 13 2S2 6.6 2 13.5C2 21.8 13 33 13 33z" fill="${THEMES[post.theme].hex}" stroke="#fff" stroke-width="2.2"/><circle cx="13" cy="13" r="4.2" fill="#fff"/></svg>`,
+      `<svg class="pin" viewBox="0 0 26 34"><path d="M13 33s11-11.2 11-19.5C24 6.6 19.1 2 13 2S2 6.6 2 13.5C2 21.8 13 33 13 33z" fill="${THEMES[post.mainTheme].hex}" stroke="#fff" stroke-width="2.2"/><circle cx="13" cy="13" r="4.2" fill="#fff"/></svg>`,
     ),
     title: post.title,
     gmpClickable: true,
@@ -64,7 +64,7 @@ function renderCluster({ count, position, markers: members }) {
   let angle = 0;
   const slices = Object.entries(THEMES).map(([key, theme]) => {
     const start = angle;
-    angle += (members.filter((m) => m.post.theme === key).length / count) * 360;
+    angle += (members.filter((m) => m.post.mainTheme === key).length / count) * 360;
     return `${theme.hex} ${start}deg ${angle}deg`;
   });
   const size = count > 20 ? 50 : count > 8 ? 44 : 38;

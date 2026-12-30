@@ -5,7 +5,7 @@ import { escapeHtml, formatDate } from "./utils.js";
 const LINK_TARGET = window.self === window.top ? "_blank" : "_top";
 
 export function createCard(post, onClose) {
-  const theme = THEMES[post.theme];
+  const theme = THEMES[post.mainTheme];
   const note = PRECISION_NOTES[post.precision];
   const photo = post.image
     ? `<img src="${escapeHtml(post.image)}?w=600&h=340&crop=1" alt="" loading="lazy">`

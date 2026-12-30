@@ -1,14 +1,14 @@
 /* VOICE everyday: a travel journal, warm and outdoorsy
    IDEA an atlas with postcards pinned to it: sea, sand-coloured land, coloured map pins, each opening a postcard
    PICTURE the map itself, full height; pins clustered, postcard popups with photo
-   COLOUR sea blue field, warm sand land, coral (trips), deep blue (on the water), pink (life & home)
+   COLOUR sea blue field, warm sand land, coral (trips), deep blue (on the water), pink (itineraries)
    TYPE DM Serif Display + Inter
    LAYOUT laptop: 380px journal sidebar left, map fills the rest; phone: title strip, map 55%, list below */
 :root{color-scheme:only light;
 --bg:#ffffff;--ink:#14212c;--mute:#5a6a76;
 --line:#e3e8ec;--soft:#f3f6f8;
 --sea:#a9d3e3;--land:#f7efdf;--border:#d9c9a8;
---trip:#ef4b3a;--water:#1662d6;--life:#d23f8c}
+--trip:#ef4b3a;--water:#1662d6;--itinerary:#d23f8c}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow:hidden}

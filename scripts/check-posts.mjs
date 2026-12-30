@@ -17,7 +17,8 @@ for (const [i, post] of posts.entries()) {
   check(!post.image || /^https:\/\//.test(post.image), "image must start with https");
   check(typeof post.lat === "number" && Math.abs(post.lat) <= 90, "lat must be between -90 and 90");
   check(typeof post.lng === "number" && Math.abs(post.lng) <= 180, "lng must be between -180 and 180");
-  check(Object.hasOwn(THEMES, post.theme), `unknown theme "${post.theme}"`);
+  check(Object.hasOwn(THEMES, post.theme) && post.theme !== "itinerary", `unknown theme "${post.theme}"`);
+  check([undefined, true].includes(post.itinerary), "itinerary must be true or left out");
   check(precisions.includes(post.precision), `unknown precision "${post.precision}"`);
   check(!seen.has(post.url), "duplicate url");
   seen.add(post.url);

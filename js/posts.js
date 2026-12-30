@@ -7,6 +7,9 @@ export const POSTS = (await response.json()).map((post, id) => ({
   ...post,
   id,
   year: Number(post.date.slice(0, 4)),
+  // Every filter the post appears under, and the one that sets its colour and label.
+  themes: post.itinerary ? [post.theme, "itinerary"] : [post.theme],
+  mainTheme: post.itinerary ? "itinerary" : post.theme,
 }));
 
 const first = Math.min(...POSTS.map((p) => p.year));
@@ -19,7 +22,9 @@ export const filters = {
   years: new Set(YEARS),
 };
 
+export const inActiveTheme = (post) => post.themes.some((key) => filters.themes.has(key));
+
 export function isVisible(post) {
-  if (!filters.themes.has(post.theme) || !filters.years.has(post.year)) return false;
+  if (!inActiveTheme(post) || !filters.years.has(post.year)) return false;
   return `${post.title} ${post.place} ${post.summary}`.toLowerCase().includes(filters.query);
 }

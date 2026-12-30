@@ -1,6 +1,6 @@
 # Ness blog map
 
-Interactive map of every post on vanessadyson.com. Plain HTML, CSS and JavaScript modules: no build step, no dependencies to install. Keep it that way unless asked.
+Interactive map of the travel and water posts on vanessadyson.com. Home and personal posts are left out on purpose. Plain HTML, CSS and JavaScript modules: no build step, no dependencies to install. Keep it that way unless asked.
 
 See [README.md](README.md) for the file layout and the fields in `data/posts.json`.
 

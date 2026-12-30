@@ -21,6 +21,7 @@
     "lng": -1.56,
     "precision": "area",
     "theme": "travel",
+    "itinerary": true,
     "summary": "A 26-mile, two-day spring hike linking Salisbury and Winchester cathedrals, split into two 13-mile days with a cosy Airbnb stop halfway. A practical guide to a mini adventure close to home."
   },
   {
@@ -45,6 +46,7 @@
     "lng": 18.068,
     "precision": "exact",
     "theme": "travel",
+    "itinerary": true,
     "summary": "Three wintry days in Stockholm in February. It wasn't quite cold enough for ice skating, but there was still plenty to do, from winter kayaking to cosy city exploring."
   },
   {
@@ -69,6 +71,7 @@
     "lng": -4.71,
     "precision": "area",
     "theme": "travel",
+    "itinerary": true,
     "summary": "A day-by-day account of walking the 96-mile West Highland Way solo in six days, from Milngavie to Fort William, with extracts from her field journal on the highs, lows and heat."
   },
   {
@@ -81,6 +84,7 @@
     "lng": -68.204,
     "precision": "area",
     "theme": "travel",
+    "itinerary": true,
     "summary": "A 14-day New England itinerary: Boston's Freedom Trail, Cape Cod beaches and lighthouses, then up the coast to Maine and Acadia National Park. Includes food and stay recommendations."
   },
   {
@@ -93,6 +97,7 @@
     "lng": 7.909,
     "precision": "area",
     "theme": "travel",
+    "itinerary": true,
     "summary": "A six-day trek along part of the Via Alpina, from Grindelwald to Kandersteg through the Lauterbrunnen Valley, with a solo day in Bern beforehand."
   },
   {
@@ -117,6 +122,7 @@
     "lng": -1.4,
     "precision": "area",
     "theme": "travel",
+    "itinerary": true,
     "summary": "Walking the 60-mile Solent Way in one go over four days, westward from Emsworth through Portsmouth, Southampton and the New Forest to finish at home."
   },
   {
@@ -153,6 +159,7 @@
     "lng": 2.715,
     "precision": "exact",
     "theme": "travel",
+    "itinerary": true,
     "summary": "Five nights of late-September sun based in Sóller, with a hire car for exploring beaches, boat trips and the island's quieter side."
   },
   {
@@ -189,6 +196,7 @@
     "lng": -5.984,
     "precision": "area",
     "theme": "travel",
+    "itinerary": true,
     "summary": "A ten-day road trip through southern Spain: two nights each in Málaga and sweltering Seville, then five lazy days in her beloved Mojácar."
   },
   {
@@ -237,6 +245,7 @@
     "lng": -1.29,
     "precision": "area",
     "theme": "travel",
+    "itinerary": true,
     "summary": "A dog-friendly midweek break on the Isle of Wight: Yarmouth, Compton Beach, Cowes, coastal walks around Shanklin, and where to eat and stay."
   },
   {
@@ -285,6 +294,7 @@
     "lng": 1.618,
     "precision": "area",
     "theme": "water",
+    "itinerary": true,
     "summary": "Four nights on a traditional 30ft gaff-rigged boat from Martham with her parents and Lola the dachshund: a UK sailing holiday when trips abroad were cancelled."
   },
   {
@@ -298,18 +308,6 @@
     "precision": "exact",
     "theme": "travel",
     "summary": "A last-minute Gutsy Girls hiking and wild camping weekend in the Lake District after lockdown, with a mountain leader and a great group of women."
-  },
-  {
-    "title": "Goodbye Manchester",
-    "url": "http://vanessadyson.com/2020/10/12/goodbye-manchester/",
-    "date": "2020-10-12",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2020/10/img_4938.jpg",
-    "place": "Salford → Lymington",
-    "lat": 50.757,
-    "lng": -1.537,
-    "precision": "home",
-    "theme": "life",
-    "summary": "After lockdown, the couple swap their Salford city flat for a house by the coast and countryside in Hampshire. A goodbye to Manchester."
   },
   {
     "title": "Where can I paddle board?",
@@ -336,18 +334,6 @@
     "summary": "Paddleboarding the Somerset coast: notes on Minehead, Dunster Beach and other spots on the Bristol Channel, plus parking, tides and its huge tidal range."
   },
   {
-    "title": "2019 reflection",
-    "url": "http://vanessadyson.com/2020/01/01/2019-reflection/",
-    "date": "2020-01-01",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2020/01/img_2418.jpg",
-    "place": "Salford, Manchester",
-    "lat": 53.4875,
-    "lng": -2.272,
-    "precision": "home",
-    "theme": "life",
-    "summary": "Looking back on 2019: losing her grandma, finding strength and positives in a hard year, and hopes for 2020."
-  },
-  {
     "title": "How to spend 48 hours in Oslo, Norway",
     "url": "http://vanessadyson.com/2019/10/19/how-to-spend-48-hours-in-oslo-norway/",
     "date": "2019-10-19",
@@ -357,6 +343,7 @@
     "lng": 10.752,
     "precision": "exact",
     "theme": "travel",
+    "itinerary": true,
     "summary": "A relaxed 48-hour Oslo city guide: Holmenkollen ski jump, the waterfront and marina, Viking and maritime museums, and island hopping on the fjord."
   },
   {
@@ -396,18 +383,6 @@
     "summary": "Her first time paddling on the British coast, on a new Red Paddle board she got for her birthday, at Hunmanby Gap near Filey over Easter."
   },
   {
-    "title": "26th year on earth",
-    "url": "http://vanessadyson.com/2019/04/23/25th-year-on-earth/",
-    "date": "2019-04-23",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2019/04/6c15279b-078e-4a71-8575-bbed1732f89f-e1556044202104.jpg",
-    "place": "Salford, Manchester",
-    "lat": 53.4865,
-    "lng": -2.268,
-    "precision": "home",
-    "theme": "life",
-    "summary": "Turning 26: raising Lola the puppy in a second-floor flat, travel, anxiety and low moods, and an honest look back at a rollercoaster year."
-  },
-  {
     "title": "A short break in Chamonix",
     "url": "http://vanessadyson.com/2019/02/08/a-short-break-in-chamonix/",
     "date": "2019-02-08",
@@ -430,42 +405,6 @@
     "precision": "exact",
     "theme": "travel",
     "summary": "A five-year anniversary treat: a review of Another Place, The Lake, a family-run boutique hotel on the shores of Ullswater."
-  },
-  {
-    "title": "Getting some head space in Wales",
-    "url": "http://vanessadyson.com/2018/10/14/getting-some-head-space-in-wales/",
-    "date": "2018-10-14",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2018/10/083cd9ad-bf84-4cd9-8666-5526725a3ff6.jpg",
-    "place": "Wales",
-    "lat": 52.3,
-    "lng": -3.8,
-    "precision": "approx",
-    "theme": "life",
-    "summary": "A candid post about anxiety and restlessness after returning to work, and how a family trip to Wales with walks and sea air brought some much-needed head space."
-  },
-  {
-    "title": "Her name was Lola",
-    "url": "http://vanessadyson.com/2018/08/13/her-name-was-lola/",
-    "date": "2018-08-13",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2018/08/534229e3-3b5d-45d1-b136-35a5c8ae6a55.jpg",
-    "place": "Salford, Manchester",
-    "lat": 53.487,
-    "lng": -2.266,
-    "precision": "home",
-    "theme": "life",
-    "summary": "Meet Lola, a chocolate and tan miniature dachshund collected from Cambridge. The tough first week, crate training, and raising a puppy in a flat."
-  },
-  {
-    "title": "Returning to work after 6 months leave",
-    "url": "http://vanessadyson.com/2018/07/23/returning-to-work-after-6-months-leave/",
-    "date": "2018-07-23",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2018/07/81fe4dc3-ee28-4812-9199-2a20720ae542.jpg",
-    "place": "Manchester",
-    "lat": 53.4808,
-    "lng": -2.2426,
-    "precision": "home",
-    "theme": "life",
-    "summary": "Going back to the office after six months of unpaid leave travelling the world, and how strange readjusting to 'normal' life felt."
   },
   {
     "title": "NYC",
@@ -501,6 +440,7 @@
     "lng": -121.81,
     "precision": "area",
     "theme": "travel",
+    "itinerary": true,
     "summary": "A guide to the Pacific Coast Highway from San Francisco to San Diego: Golden Gate viewpoints, Big Sur, seaside towns and why you should take your time."
   },
   {
@@ -525,6 +465,7 @@
     "lng": 17.107,
     "precision": "area",
     "theme": "travel",
+    "itinerary": true,
     "summary": "A five-night Central Europe itinerary by train: Budapest's thermal baths and Danube views, then Bratislava and Vienna."
   },
   {
@@ -600,18 +541,6 @@
     "summary": "One month into a career break: Dubai, Sri Lanka and Kuala Lumpur so far, the facts and figures, and why they prefer slow travel."
   },
   {
-    "title": "Asia without an Instagram filter",
-    "url": "http://vanessadyson.com/2018/01/30/asia-without-an-instagram-filter/",
-    "date": "2018-01-30",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2018/01/c213e2e4-e5bf-46b1-8995-1721d86e63d1.jpg",
-    "place": "Southeast Asia",
-    "lat": 3.16,
-    "lng": 101.71,
-    "precision": "approx",
-    "theme": "life",
-    "summary": "An honest, unfiltered look at long-term travel in Asia: the frustrations Instagram doesn't show once a trip lasts months rather than weeks."
-  },
-  {
     "title": "Ella – Little Adam’s Peak",
     "url": "http://vanessadyson.com/2018/01/17/ella-little-adams-peak/",
     "date": "2018-01-17",
@@ -646,42 +575,6 @@
     "precision": "exact",
     "theme": "travel",
     "summary": "Dubai, 3–7 January 2018, in pictures. The first stop of six months' travel."
-  },
-  {
-    "title": "Unpaid leave",
-    "url": "http://vanessadyson.com/2017/12/31/unpaid-leave/",
-    "date": "2017-12-31",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2017/12/image1.jpg",
-    "place": "Manchester",
-    "lat": 53.4795,
-    "lng": -2.245,
-    "precision": "home",
-    "theme": "life",
-    "summary": "On the eve of taking six months' unpaid leave to travel with Alex: chasing a long-held dream while everyone else goes back to work."
-  },
-  {
-    "title": "2017…",
-    "url": "http://vanessadyson.com/2017/12/16/2017/",
-    "date": "2017-12-16",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2017/12/new-year-ahead.jpg",
-    "place": "Salford, Manchester",
-    "lat": 53.486,
-    "lng": -2.27,
-    "precision": "home",
-    "theme": "life",
-    "summary": "A look back at a hectic 2017: settling into the new apartment, a bathroom renovation, skiing in Val Thorens, travel, and big plans for 2018."
-  },
-  {
-    "title": "Things I’ve learnt since dating a web developer",
-    "url": "http://vanessadyson.com/2017/10/28/things-ive-learnt-since-dating-a-web-developer/",
-    "date": "2017-10-28",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2017/08/f8f532f6-ddc7-45cf-a7eb-b13bff82c284.jpg",
-    "place": "Manchester",
-    "lat": 53.4815,
-    "lng": -2.24,
-    "precision": "home",
-    "theme": "life",
-    "summary": "A light-hearted list of things she's learnt from dating a self-taught web developer."
   },
   {
     "title": "Random Road trip",
@@ -720,18 +613,6 @@
     "summary": "Walking in the Cotswolds, in pictures."
   },
   {
-    "title": "Kokedema Workshop",
-    "url": "http://vanessadyson.com/2017/09/10/kokedema-workshop/",
-    "date": "2017-09-10",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2017/09/2d4a197c-1eb1-4714-a598-7b2f028535d9.jpg",
-    "place": "Northern Quarter, Manchester",
-    "lat": 53.484,
-    "lng": -2.236,
-    "precision": "exact",
-    "theme": "life",
-    "summary": "A kokedama (Japanese 'moss ball') plant workshop with Geo-fleur at a new independent shop in Manchester's Northern Quarter."
-  },
-  {
     "title": "A trip to Whitby – in pictures",
     "url": "http://vanessadyson.com/2017/08/28/a-trip-to-whitby-in-pictures/",
     "date": "2017-08-28",
@@ -742,18 +623,6 @@
     "precision": "exact",
     "theme": "travel",
     "summary": "A trip to Whitby on the Yorkshire coast, in pictures."
-  },
-  {
-    "title": "Bathroom renovation",
-    "url": "http://vanessadyson.com/2017/07/12/bathroom-renovation/",
-    "date": "2017-07-12",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2017/07/52d646d8-cb9d-45e4-b13f-5a249566eb78.jpg",
-    "place": "Salford, Manchester",
-    "lat": 53.4858,
-    "lng": -2.2665,
-    "precision": "home",
-    "theme": "life",
-    "summary": "The saga of renovating the bathroom in their first home: hexagon tiles, plans, delays and the finished result."
   },
   {
     "title": "Escaping the city",
@@ -768,18 +637,6 @@
     "summary": "Escaping the city for a weekend at the family holiday home in Filey: quirky Scarborough, sunny beach walks and a spontaneous sea dip."
   },
   {
-    "title": "Fragile lives",
-    "url": "http://vanessadyson.com/2017/05/14/fragile-lives/",
-    "date": "2017-05-14",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2017/05/img_2091.jpg",
-    "place": "Manchester",
-    "lat": 53.479,
-    "lng": -2.238,
-    "precision": "home",
-    "theme": "life",
-    "summary": "A book review of Fragile Lives, heart surgeon Stephen Westaby's memoir of life-and-death cases on the operating table."
-  },
-  {
     "title": "The Grand Canyon – an experience of a life time",
     "url": "http://vanessadyson.com/2017/04/28/the-grand-canyon-an-experience-of-a-life-time/",
     "date": "2017-04-28",
@@ -790,42 +647,6 @@
     "precision": "area",
     "theme": "travel",
     "summary": "A girls' trip to Las Vegas and the highlight: a limo transfer and helicopter flight into the Grand Canyon, with plenty of geography facts."
-  },
-  {
-    "title": "Quarter life crisis",
-    "url": "http://vanessadyson.com/2017/04/07/quarter-life-crisis/",
-    "date": "2017-04-07",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2017/04/quarter-life.png",
-    "place": "Manchester",
-    "lat": 53.482,
-    "lng": -2.246,
-    "precision": "home",
-    "theme": "life",
-    "summary": "Turning 24 and asking big questions about career, travel and life. Is this a quarter-life crisis?"
-  },
-  {
-    "title": "Planning, prioritising and making decisions",
-    "url": "http://vanessadyson.com/2017/03/04/planning-prioritising-and-making-decisions/",
-    "date": "2017-03-04",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2017/03/tempimageforsave.jpg",
-    "place": "Manchester",
-    "lat": 53.48,
-    "lng": -2.235,
-    "precision": "home",
-    "theme": "life",
-    "summary": "What a work course on planning, prioritising and decision making taught her, and how she applies it to life goals."
-  },
-  {
-    "title": "Wine and Cheese evening",
-    "url": "http://vanessadyson.com/2017/02/27/wine-and-cheese-evening/",
-    "date": "2017-02-27",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2017/02/c81967eb-f44b-41e4-877a-86c73fb4b168.jpg",
-    "place": "Salford, Manchester",
-    "lat": 53.4868,
-    "lng": -2.269,
-    "precision": "home",
-    "theme": "life",
-    "summary": "Hosting a wine and cheese night with girlfriends, with tips for making it a fun, easy get-together."
   },
   {
     "title": "Val Thorens",
@@ -840,18 +661,6 @@
     "summary": "A ski trip to Val Thorens, Europe's highest ski resort: their first chalet experience and why VT keeps winning 'world's best ski resort'."
   },
   {
-    "title": "I don’t have my s**t together and it’s January!",
-    "url": "http://vanessadyson.com/2017/01/06/i-dont-have-my-st-together-and-its-january/",
-    "date": "2017-01-06",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2017/01/what-to-do-about-january-blues1.jpg",
-    "place": "Manchester",
-    "lat": 53.4785,
-    "lng": -2.244,
-    "precision": "home",
-    "theme": "life",
-    "summary": "On not having a grand plan for the new year, and why it's okay to feel unmotivated by January's resolution culture."
-  },
-  {
     "title": "A trip to Copenhagen – in pictures",
     "url": "http://vanessadyson.com/2016/11/28/a-trip-to-copenhagen-in-pictures/",
     "date": "2016-11-28",
@@ -862,18 +671,6 @@
     "precision": "exact",
     "theme": "travel",
     "summary": "A weekend in Copenhagen, in pictures."
-  },
-  {
-    "title": "3 months have gone by….",
-    "url": "http://vanessadyson.com/2016/11/12/3-months-have-gone-by/",
-    "date": "2016-11-12",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2016/11/img_4953.jpg",
-    "place": "Salford, Manchester",
-    "lat": 53.4862,
-    "lng": -2.2675,
-    "precision": "home",
-    "theme": "life",
-    "summary": "Getting on the property ladder: buying their first home, a duplex apartment in the Grade II-listed old Salford Royal building."
   },
   {
     "title": "5 quick tips about travelling in Vietnam",
@@ -897,79 +694,8 @@
     "lng": 105.85,
     "precision": "area",
     "theme": "travel",
+    "itinerary": true,
     "summary": "A detailed two-week Vietnam itinerary: Hanoi, sleeper trains to Sapa and Fansipan, Halong Bay and Cat Ba, then down to Hoi An and beyond."
-  },
-  {
-    "title": "Grief, a year on",
-    "url": "http://vanessadyson.com/2016/04/21/grief-a-year-on/",
-    "date": "2016-04-21",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2016/04/tumblr_nxl9nkvgwa1te5l8lo1_1280.jpg",
-    "place": "Manchester",
-    "lat": 53.4775,
-    "lng": -2.241,
-    "precision": "home",
-    "theme": "life",
-    "summary": "Reflecting on the first year without her grandad and how grief comes in waves, with no set order or timeline."
-  },
-  {
-    "title": "Birchbox April 2016 review",
-    "url": "http://vanessadyson.com/2016/04/15/birchbox-april-2016-review/",
-    "date": "2016-04-15",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2016/04/image3.jpeg",
-    "place": "Manchester",
-    "lat": 53.483,
-    "lng": -2.242,
-    "precision": "home",
-    "theme": "life",
-    "summary": "Her first Birchbox: an April 2016 beauty box review featuring a Rifle Paper Co. design and Benefit's latest launch."
-  },
-  {
-    "title": "Little extras",
-    "url": "http://vanessadyson.com/2016/04/05/little-extras/",
-    "date": "2016-04-05",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2016/04/image2.jpeg",
-    "place": "Manchester",
-    "lat": 53.481,
-    "lng": -2.247,
-    "precision": "home",
-    "theme": "life",
-    "summary": "Little Extras: her handmade home decor accessories shop, with links to its Instagram and Etsy."
-  },
-  {
-    "title": "Baking Disasters",
-    "url": "http://vanessadyson.com/2016/04/03/baking-disasters/",
-    "date": "2016-04-03",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2016/04/img_7340.jpg",
-    "place": "Manchester",
-    "lat": 53.4805,
-    "lng": -2.239,
-    "precision": "home",
-    "theme": "life",
-    "summary": "Ticking 'bake a cake' off the bucket list: a cupcake trial run and a birthday cake for her boyfriend. It didn't go entirely to plan."
-  },
-  {
-    "title": "Spring Clean",
-    "url": "http://vanessadyson.com/2016/03/28/spring-clean/",
-    "date": "2016-03-28",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2016/03/img_7070.jpg",
-    "place": "Manchester",
-    "lat": 53.4825,
-    "lng": -2.237,
-    "precision": "home",
-    "theme": "life",
-    "summary": "A spring refresh of their rented flat's bedroom with fresh white paint and new accessories."
-  },
-  {
-    "title": "2015 in brief",
-    "url": "http://vanessadyson.com/2016/01/19/2015-in-brief/",
-    "date": "2016-01-19",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2016/01/92f10c75a7a9f21ab0c69521864a5181.jpg",
-    "place": "Manchester",
-    "lat": 53.4795,
-    "lng": -2.236,
-    "precision": "home",
-    "theme": "life",
-    "summary": "2015 in brief: despite some hard moments, a life-changing year including a new career at the Environment Agency and moving in with Alex."
   },
   {
     "title": "Wild Northumbrian experience",
@@ -996,66 +722,6 @@
     "summary": "Trying the new craze of stand-up paddleboard yoga on the water at Salford Quays."
   },
   {
-    "title": "Couch to 10km",
-    "url": "http://vanessadyson.com/2015/09/06/couch-to-10km/",
-    "date": "2015-09-06",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2015/09/img_5507.jpg",
-    "place": "Salford Quays",
-    "lat": 53.4715,
-    "lng": -2.295,
-    "precision": "approx",
-    "theme": "life",
-    "summary": "From barely managing 2km to finishing her first 10K race: Park Runs, Great Run Local at Salford Quays, and cycling to work for cross-training."
-  },
-  {
-    "title": "Card File Drawer Hack",
-    "url": "http://vanessadyson.com/2015/08/20/card-file-drawer-hack/",
-    "date": "2015-08-20",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2015/08/thumb_sam_0710_1024.jpg",
-    "place": "Manchester",
-    "lat": 53.4835,
-    "lng": -2.2455,
-    "precision": "home",
-    "theme": "life",
-    "summary": "Upcycling car-boot-sale drawers into vintage-style card file drawers by sanding them and staining the wood."
-  },
-  {
-    "title": "My first project",
-    "url": "http://vanessadyson.com/2015/08/10/my-first-project/",
-    "date": "2015-08-10",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2015/08/thumb_sam_0673_1024.jpg",
-    "place": "Manchester",
-    "lat": 53.479,
-    "lng": -2.2475,
-    "precision": "home",
-    "theme": "life",
-    "summary": "Her first completed upcycling project: a charity-shop chair, restored and reupholstered."
-  },
-  {
-    "title": "British Cycling – Breeze achieved a new GUINNESS WORLD RECORD®",
-    "url": "http://vanessadyson.com/2015/08/03/british-cycling-breeze-achieved-a-new-guinness-world-record/",
-    "date": "2015-08-03",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2015/08/thumb_img_5247_1024.jpg",
-    "place": "National Cycling Centre, Manchester",
-    "lat": 53.4846,
-    "lng": -2.1915,
-    "precision": "exact",
-    "theme": "life",
-    "summary": "British Cycling's Breeze programme sets a Guinness World Record, with 120 women generating the most mechanical energy on static bikes in an hour."
-  },
-  {
-    "title": "Is the grass always greener?",
-    "url": "http://vanessadyson.com/2015/07/30/is-the-grass-always-greener/",
-    "date": "2015-07-30",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2015/07/in-the-end-we-only-regret-the-chances-we-didnt-take.jpg",
-    "place": "Manchester",
-    "lat": 53.484,
-    "lng": -2.2405,
-    "precision": "home",
-    "theme": "life",
-    "summary": "Is the grass always greener? Wrestling with the pull between travelling the world and building 'real life' at home."
-  },
-  {
     "title": "Mojácar",
     "url": "http://vanessadyson.com/2015/07/21/mojacar/",
     "date": "2015-07-21",
@@ -1068,30 +734,6 @@
     "summary": "Twelve years of holidays in Mojácar: why this whitewashed hilltop town on Almería's coast is her home from home."
   },
   {
-    "title": "Grief",
-    "url": "http://vanessadyson.com/2015/07/13/grief/",
-    "date": "2015-07-13",
-    "image": "",
-    "place": "Manchester",
-    "lat": 53.478,
-    "lng": -2.245,
-    "precision": "home",
-    "theme": "life",
-    "summary": "Coping with the sudden loss of her grandad, and finding ways to process grief rather than trying to 'fix' it."
-  },
-  {
-    "title": "Stereotypes- who needs them?",
-    "url": "http://vanessadyson.com/2015/05/23/stereotypes-who-needs-them/",
-    "date": "2015-05-23",
-    "image": "https://vanessadyson9.wordpress.com/wp-content/uploads/2015/05/img-20150521-00184.jpg",
-    "place": "Manchester",
-    "lat": 53.4815,
-    "lng": -2.248,
-    "precision": "home",
-    "theme": "life",
-    "summary": "On workplace stereotypes and women working in traditionally male-dominated, hands-on environmental jobs."
-  },
-  {
     "title": "Cold Water Working Training",
     "url": "http://vanessadyson.com/2015/01/28/cold-water-working-training/",
     "date": "2015-01-28",
@@ -1102,17 +744,5 @@
     "precision": "area",
     "theme": "water",
     "summary": "Cold water working training with Spartan Rescue, including wading into the River Ribble to feel the power of the current."
-  },
-  {
-    "title": "A new year, a new start!",
-    "url": "http://vanessadyson.com/2015/01/25/a-new-year-a-new-start/",
-    "date": "2015-01-25",
-    "image": "",
-    "place": "Manchester",
-    "lat": 53.48,
-    "lng": -2.25,
-    "precision": "home",
-    "theme": "life",
-    "summary": "A fresh start after graduating in geography: leaving her first job for a field operations role at the Environment Agency."
   }
 ]

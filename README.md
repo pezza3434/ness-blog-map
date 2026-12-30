@@ -1,6 +1,6 @@
 # Ness' bit of everything, mapped
 
-An interactive map of every post on [vanessadyson.com](https://vanessadyson.com/). Each post is a pin; click it for a photo, a short summary and a link to the full post.
+An interactive map of the travel and water posts on [vanessadyson.com](https://vanessadyson.com/). Each post is a pin; click it for a photo, a short summary and a link to the full post.
 
 Live at https://pezza3434.github.io/ness-blog-map/
 
@@ -37,7 +37,8 @@ Add an object to `data/posts.json`:
 | `image` | Featured image URL, or empty for a coloured panel |
 | `lat`, `lng` | Coordinates |
 | `precision` | `exact`, `area`, `approx` or `home` |
-| `theme` | `travel`, `water` or `life` |
+| `theme` | `travel` or `water` |
+| `itinerary` | `true` if the post gives a day-by-day plan or route a reader could follow; otherwise leave it out. The post then also appears under Itineraries |
 
 Update the post count in the `og:description` tag in `index.html`, then run `npm run check`. The same check runs on GitHub for every pull request and every push to `main`.
 

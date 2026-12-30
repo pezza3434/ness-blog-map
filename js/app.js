@@ -1,6 +1,6 @@
 import { THEMES } from "./config.js";
 import { fitVisible, loadMap, openPost, updateMarkers } from "./map.js";
-import { filters, isVisible, POSTS, YEARS } from "./posts.js";
+import { filters, inActiveTheme, isVisible, POSTS, YEARS } from "./posts.js";
 import { escapeHtml } from "./utils.js";
 
 const $ = (id) => document.getElementById(id);
@@ -20,7 +20,7 @@ function render() {
 function renderThemes() {
   $("chips").innerHTML = Object.entries(THEMES)
     .map(([key, theme]) => {
-      const count = POSTS.filter((p) => p.theme === key).length;
+      const count = POSTS.filter((p) => p.themes.includes(key)).length;
       return `<button type="button" class="chip" style="--c:${theme.color}" data-theme-key="${key}" aria-pressed="${filters.themes.has(key)}"><i></i>${theme.name}<b>${count}</b></button>`;
     })
     .join("");
@@ -28,7 +28,7 @@ function renderThemes() {
 
 function renderYears() {
   const counts = YEARS.map(
-    (year) => POSTS.filter((p) => p.year === year && filters.themes.has(p.theme)).length,
+    (year) => POSTS.filter((p) => p.year === year && inActiveTheme(p)).length,
   );
   const highest = Math.max(...counts, 1);
   $("years").innerHTML = YEARS.map((year, i) => {
@@ -48,7 +48,7 @@ function listItem(post) {
   const photo = post.image
     ? `background-image:url('${escapeHtml(post.image)}?w=160&h=120&crop=1')`
     : "";
-  return `<button type="button" class="item${post.id === activeId ? " on" : ""}" data-id="${post.id}" style="--c:${THEMES[post.theme].color}"><div class="th" style="${photo}"></div><div><h3>${escapeHtml(post.title)}</h3><p>${escapeHtml(post.place)} · ${post.year}</p></div></button>`;
+  return `<button type="button" class="item${post.id === activeId ? " on" : ""}" data-id="${post.id}" style="--c:${THEMES[post.mainTheme].color}"><div class="th" style="${photo}"></div><div><h3>${escapeHtml(post.title)}</h3><p>${escapeHtml(post.place)} · ${post.year}</p></div></button>`;
 }
 
 function setActive(id) {
