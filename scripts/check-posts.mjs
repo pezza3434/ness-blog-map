@@ -1,5 +1,6 @@
 // Checks data/posts.json for mistakes before they reach the live map.
 import { readFile } from "node:fs/promises";
+import { ACTIVITIES } from "../js/activities.js";
 import { PRECISION_NOTES, THEMES } from "../js/config.js";
 
 const posts = JSON.parse(await readFile(new URL("../data/posts.json", import.meta.url), "utf8"));
@@ -20,6 +21,8 @@ for (const [i, post] of posts.entries()) {
   check(Object.hasOwn(THEMES, post.theme) && post.theme !== "itinerary", `unknown theme "${post.theme}"`);
   check([undefined, true].includes(post.itinerary), "itinerary must be true or left out");
   check(precisions.includes(post.precision), `unknown precision "${post.precision}"`);
+  for (const key of post.activities ?? [])
+    check(Object.hasOwn(ACTIVITIES, key), `unknown activity "${key}"`);
   check(!seen.has(post.url), "duplicate url");
   seen.add(post.url);
 }

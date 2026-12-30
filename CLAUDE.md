@@ -19,6 +19,7 @@ The post data check also runs on GitHub, but a failure does not stop the deploy.
 
 - New posts can be read from the WordPress.com public API: `https://public-api.wordpress.com/wp/v2/sites/vanessadyson.com/posts`
 - Write a one or two sentence summary in our own words, and set `precision` honestly: only use `exact` when the post names the spot.
+- List every activity the writer actually did in `activities`, using the keys in `js/activities.js`.
 - Update the post count in the `og:description` tag in `index.html`. The check fails if it is wrong.
 
 ## Things to know

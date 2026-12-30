@@ -1,6 +1,7 @@
+import { ACTIVITIES, findActivities } from "./activities.js";
 import { THEMES } from "./config.js";
 import { fitVisible, loadMap, openPost, updateMarkers } from "./map.js";
-import { filters, inActiveTheme, isVisible, POSTS, YEARS } from "./posts.js";
+import { filters, FIRST_YEAR, inActiveTheme, isVisible, LAST_YEAR, POSTS } from "./posts.js";
 import { escapeHtml } from "./utils.js";
 
 const $ = (id) => document.getElementById(id);
@@ -13,7 +14,7 @@ function render() {
   $("count").textContent =
     visible.length === POSTS.length ? POSTS.length : `${visible.length} of ${POSTS.length}`;
   renderThemes();
-  renderYears();
+  renderActivities();
   renderList(visible);
 }
 
@@ -26,16 +27,16 @@ function renderThemes() {
     .join("");
 }
 
-function renderYears() {
-  const counts = YEARS.map(
-    (year) => POSTS.filter((p) => p.year === year && inActiveTheme(p)).length,
-  );
-  const highest = Math.max(...counts, 1);
-  $("years").innerHTML = YEARS.map((year, i) => {
-    const count = counts[i];
-    const height = count ? Math.max(4, (count / highest) * 38) : 0;
-    return `<button type="button" class="yr" data-year="${year}" aria-pressed="${filters.years.has(year)}" title="${year}: ${count} post${count === 1 ? "" : "s"}"><span style="height:${height}px"></span>'${String(year).slice(2)}</button>`;
-  }).join("");
+function renderActivities() {
+  const matches = findActivities(filters.query);
+  $("acts").innerHTML = Object.entries(ACTIVITIES)
+    .map(([key, { name, icon }]) => {
+      const count = POSTS.filter((p) => inActiveTheme(p) && p.activities.includes(key)).length;
+      const state = `${matches.includes(key) ? " hit" : ""}${count ? "" : " none"}`;
+      return `<button type="button" class="act${state}" data-activity="${key}" aria-pressed="${filters.activity === key}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${icon}"/></svg><span>${name}</span><b>${count}</b></button>`;
+    })
+    .join("");
+  $("allacts").hidden = !filters.activity;
 }
 
 function renderList(visible) {
@@ -60,10 +61,6 @@ function setActive(id) {
   if (item && !isPhone()) item.scrollIntoView({ block: "nearest", behavior: "smooth" });
 }
 
-function showAllYears() {
-  filters.years = new Set(YEARS);
-}
-
 $("chips").onclick = (event) => {
   const key = event.target.closest(".chip")?.dataset.themeKey;
   if (!key) return;
@@ -73,25 +70,21 @@ $("chips").onclick = (event) => {
   render();
 };
 
-$("years").onclick = (event) => {
-  const button = event.target.closest(".yr");
-  if (!button) return;
-  const year = Number(button.dataset.year);
-  if (filters.years.size === YEARS.length) filters.years = new Set([year]);
-  else if (!filters.years.has(year)) filters.years.add(year);
-  else {
-    filters.years.delete(year);
-    if (!filters.years.size) showAllYears();
-  }
+function chooseActivity(key) {
+  filters.activity = key;
   render();
   fitVisible();
+}
+
+$("acts").onclick = (event) => {
+  const key = event.target.closest(".act")?.dataset.activity;
+  if (!key) return;
+  chooseActivity(filters.activity === key ? null : key);
+  // Drawing the buttons again loses keyboard focus, so put it back.
+  document.querySelector(`[data-activity="${key}"]`).focus({ preventScroll: true });
 };
 
-$("allyrs").onclick = () => {
-  showAllYears();
-  render();
-  fitVisible();
-};
+$("allacts").onclick = () => chooseActivity(null);
 
 let searchTimer;
 $("q").oninput = (event) => {
@@ -110,7 +103,6 @@ $("list").onclick = (event) => {
   if (isPhone()) document.querySelector(".mapwrap").scrollIntoView({ behavior: "smooth" });
 };
 
-$("span").textContent = `${YEARS[0]} to ${YEARS.at(-1)}`;
-$("years").style.setProperty("--years", YEARS.length);
+$("span").textContent = `${FIRST_YEAR} to ${LAST_YEAR}`;
 render();
 loadMap(setActive);

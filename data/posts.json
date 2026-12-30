@@ -9,6 +9,7 @@
     "lng": -4.636,
     "precision": "exact",
     "theme": "water",
+    "activities": ["sailing", "swimming"],
     "summary": "A week living aboard Musketeer, the couple's 26ft Contessa, for Fowey Royal Regatta. Passage races, 'round the cans' racing, exploring Cornwall with friends, and the unglamorous truth about life on a small boat."
   },
   {
@@ -22,6 +23,7 @@
     "precision": "area",
     "theme": "travel",
     "itinerary": true,
+    "activities": ["hiking"],
     "summary": "A 26-mile, two-day spring hike linking Salisbury and Winchester cathedrals, split into two 13-mile days with a cosy Airbnb stop halfway. A practical guide to a mini adventure close to home."
   },
   {
@@ -34,6 +36,7 @@
     "lng": 80.425,
     "precision": "exact",
     "theme": "water",
+    "activities": ["surfing"],
     "summary": "A return to Weligama for a week at Layback Surf Camp: the long journey south by train from Colombo, daily surf lessons, and how the town has changed since her first visit in 2018."
   },
   {
@@ -47,6 +50,7 @@
     "precision": "exact",
     "theme": "travel",
     "itinerary": true,
+    "activities": ["cities", "kayaking"],
     "summary": "Three wintry days in Stockholm in February. It wasn't quite cold enough for ice skating, but there was still plenty to do, from winter kayaking to cosy city exploring."
   },
   {
@@ -59,6 +63,7 @@
     "lng": 6.66,
     "precision": "area",
     "theme": "water",
+    "activities": ["hiking", "kayaking", "swimming"],
     "summary": "A Sidetracked Adventures week of hiking and kayaking among Norway's fjords in July: unexpected heatwave sunshine, cold swims, mountain air and long glowing evenings."
   },
   {
@@ -72,6 +77,7 @@
     "precision": "area",
     "theme": "travel",
     "itinerary": true,
+    "activities": ["hiking"],
     "summary": "A day-by-day account of walking the 96-mile West Highland Way solo in six days, from Milngavie to Fort William, with extracts from her field journal on the highs, lows and heat."
   },
   {
@@ -85,6 +91,7 @@
     "precision": "area",
     "theme": "travel",
     "itinerary": true,
+    "activities": ["roadtrips", "hiking", "kayaking"],
     "summary": "A 14-day New England itinerary: Boston's Freedom Trail, Cape Cod beaches and lighthouses, then up the coast to Maine and Acadia National Park. Includes food and stay recommendations."
   },
   {
@@ -98,6 +105,7 @@
     "precision": "area",
     "theme": "travel",
     "itinerary": true,
+    "activities": ["hiking", "swimming"],
     "summary": "A six-day trek along part of the Via Alpina, from Grindelwald to Kandersteg through the Lauterbrunnen Valley, with a solo day in Bern beforehand."
   },
   {
@@ -110,6 +118,7 @@
     "lng": -1.3,
     "precision": "approx",
     "theme": "water",
+    "activities": ["sailing"],
     "summary": "Sailing from Bembridge to Studland Bay round the 'back of the island', when a pod of dolphins joined the boat for a magical hour."
   },
   {
@@ -123,6 +132,7 @@
     "precision": "area",
     "theme": "travel",
     "itinerary": true,
+    "activities": ["hiking"],
     "summary": "Walking the 60-mile Solent Way in one go over four days, westward from Emsworth through Portsmouth, Southampton and the New Forest to finish at home."
   },
   {
@@ -135,6 +145,7 @@
     "lng": -1.49,
     "precision": "area",
     "theme": "travel",
+    "activities": ["stays"],
     "summary": "Two peaceful, dog-friendly nights in 'The Poppy', an upcycled treehouse cabin by Wild Escapes overlooking a vineyard in the Hampshire countryside."
   },
   {
@@ -147,6 +158,7 @@
     "lng": 4.996,
     "precision": "exact",
     "theme": "travel",
+    "activities": ["cities"],
     "summary": "A 30th birthday long weekend based at a lakeside guesthouse just outside Amsterdam, mixing city days with cycling through the Dutch countryside."
   },
   {
@@ -160,6 +172,7 @@
     "precision": "exact",
     "theme": "travel",
     "itinerary": true,
+    "activities": ["hiking"],
     "summary": "Five nights of late-September sun based in Sóller, with a hire car for exploring beaches, boat trips and the island's quieter side."
   },
   {
@@ -172,6 +185,7 @@
     "lng": 25.25,
     "precision": "area",
     "theme": "water",
+    "activities": ["kayaking", "swimming"],
     "summary": "A women-only summer kayak expedition through Finland's archipelago with a wilderness chef: island camps, saunas, skinny dips and remarkable camp-cooked meals."
   },
   {
@@ -184,6 +198,7 @@
     "lng": -1.53,
     "precision": "home",
     "theme": "water",
+    "activities": ["swimming"],
     "summary": "How regular sea dipping became an addiction after moving to the south coast: the thrill, the health benefits, and building up a tolerance to swim without a wetsuit through winter."
   },
   {
@@ -197,6 +212,7 @@
     "precision": "area",
     "theme": "travel",
     "itinerary": true,
+    "activities": ["roadtrips"],
     "summary": "A ten-day road trip through southern Spain: two nights each in Málaga and sweltering Seville, then five lazy days in her beloved Mojácar."
   },
   {
@@ -209,6 +225,7 @@
     "lng": -2.312,
     "precision": "exact",
     "theme": "water",
+    "activities": ["paddleboarding"],
     "summary": "A one-day Gutsy Girls paddleboarding adventure along the Somerset Coal Canal and the Kennet & Avon, crossing the Dundas and Avoncliff aqueducts."
   },
   {
@@ -221,6 +238,7 @@
     "lng": 27.42,
     "precision": "area",
     "theme": "travel",
+    "activities": ["skiing"],
     "summary": "A solo, women-only backcountry hut-to-hut ski tour in Arctic Finland with Sidetracked Adventures. One of her biggest adventures yet."
   },
   {
@@ -233,6 +251,7 @@
     "lng": -1.44,
     "precision": "area",
     "theme": "water",
+    "activities": ["paddleboarding", "sailing"],
     "summary": "A micro-adventure: she paddleboards while Alex sails his Wayfarer dinghy from Lymington up the Beaulieu River to Bucklers Hard, riding the tide and a south-westerly breeze."
   },
   {
@@ -246,6 +265,7 @@
     "precision": "area",
     "theme": "travel",
     "itinerary": true,
+    "activities": ["hiking", "swimming"],
     "summary": "A dog-friendly midweek break on the Isle of Wight: Yarmouth, Compton Beach, Cowes, coastal walks around Shanklin, and where to eat and stay."
   },
   {
@@ -258,6 +278,7 @@
     "lng": -1.585,
     "precision": "exact",
     "theme": "water",
+    "activities": ["paddleboarding"],
     "summary": "A guided West Solent SUP tour from Keyhaven to Colwell Bay and on round to the Needles and Alum Bay, with a support boat alongside."
   },
   {
@@ -270,6 +291,7 @@
     "lng": -5.1,
     "precision": "exact",
     "theme": "water",
+    "activities": ["surfing"],
     "summary": "A Women and Waves surf coaching weekend in Newquay. Learning to surf at Fistral after lockdown lifted, and why doing something completely different felt so good."
   },
   {
@@ -282,6 +304,7 @@
     "lng": -1.545,
     "precision": "home",
     "theme": "water",
+    "activities": ["paddleboarding"],
     "summary": "Tips and gear research for moving an inflated paddleboard from the garage to the water, now that she lives within walking distance of a slipway."
   },
   {
@@ -295,6 +318,7 @@
     "precision": "area",
     "theme": "water",
     "itinerary": true,
+    "activities": ["sailing"],
     "summary": "Four nights on a traditional 30ft gaff-rigged boat from Martham with her parents and Lola the dachshund: a UK sailing holiday when trips abroad were cancelled."
   },
   {
@@ -307,6 +331,7 @@
     "lng": -2.95,
     "precision": "exact",
     "theme": "travel",
+    "activities": ["hiking"],
     "summary": "A last-minute Gutsy Girls hiking and wild camping weekend in the Lake District after lockdown, with a mountain leader and a great group of women."
   },
   {
@@ -319,6 +344,7 @@
     "lng": -2.27,
     "precision": "approx",
     "theme": "water",
+    "activities": ["paddleboarding"],
     "summary": "A beginner's guide to where you can legally paddleboard in the UK: canal licences, river access, lakes, the coast, and how Scotland's rules differ."
   },
   {
@@ -331,6 +357,7 @@
     "lng": -3.44,
     "precision": "exact",
     "theme": "water",
+    "activities": ["paddleboarding"],
     "summary": "Paddleboarding the Somerset coast: notes on Minehead, Dunster Beach and other spots on the Bristol Channel, plus parking, tides and its huge tidal range."
   },
   {
@@ -344,6 +371,7 @@
     "precision": "exact",
     "theme": "travel",
     "itinerary": true,
+    "activities": ["cities"],
     "summary": "A relaxed 48-hour Oslo city guide: Holmenkollen ski jump, the waterfront and marina, Viking and maritime museums, and island hopping on the fjord."
   },
   {
@@ -356,6 +384,7 @@
     "lng": -1.83,
     "precision": "approx",
     "theme": "water",
+    "activities": ["paddleboarding"],
     "summary": "A practical guide to flying with an inflatable paddleboard, from her trip to Spain: insurance, airline weight limits, packing and protecting the fin."
   },
   {
@@ -368,6 +397,7 @@
     "lng": -6.95,
     "precision": "exact",
     "theme": "water",
+    "activities": ["paddleboarding", "swimming"],
     "summary": "A Gutsy Girls weekend on the north coast of Northern Ireland: giant SUP sessions, river and ocean paddling, and making new adventurous friends."
   },
   {
@@ -380,6 +410,7 @@
     "lng": -0.3,
     "precision": "exact",
     "theme": "water",
+    "activities": ["paddleboarding"],
     "summary": "Her first time paddling on the British coast, on a new Red Paddle board she got for her birthday, at Hunmanby Gap near Filey over Easter."
   },
   {
@@ -392,6 +423,7 @@
     "lng": 6.869,
     "precision": "exact",
     "theme": "travel",
+    "activities": ["skiing"],
     "summary": "A short ski trip to Chamonix in the French Alps, told in photos."
   },
   {
@@ -404,6 +436,7 @@
     "lng": -2.86,
     "precision": "exact",
     "theme": "travel",
+    "activities": ["stays"],
     "summary": "A five-year anniversary treat: a review of Another Place, The Lake, a family-run boutique hotel on the shores of Ullswater."
   },
   {
@@ -416,6 +449,7 @@
     "lng": -73.985,
     "precision": "exact",
     "theme": "travel",
+    "activities": ["cities"],
     "summary": "The big city, in pictures."
   },
   {
@@ -428,6 +462,7 @@
     "lng": -123.12,
     "precision": "exact",
     "theme": "travel",
+    "activities": ["cities"],
     "summary": "Her second visit to Vancouver: why she loves it, plus things to do, from cycling Stanley Park to the city beaches and the mountains."
   },
   {
@@ -441,6 +476,7 @@
     "precision": "area",
     "theme": "travel",
     "itinerary": true,
+    "activities": ["roadtrips"],
     "summary": "A guide to the Pacific Coast Highway from San Francisco to San Diego: Golden Gate viewpoints, Big Sur, seaside towns and why you should take your time."
   },
   {
@@ -466,6 +502,7 @@
     "precision": "area",
     "theme": "travel",
     "itinerary": true,
+    "activities": ["cities"],
     "summary": "A five-night Central Europe itinerary by train: Budapest's thermal baths and Danube views, then Bratislava and Vienna."
   },
   {
@@ -478,6 +515,7 @@
     "lng": 153.09,
     "precision": "area",
     "theme": "water",
+    "activities": ["paddleboarding", "kayaking"],
     "summary": "Three weeks in Australia: SUP at St Kilda, kayaking Port Phillip Bay and the Noosa River, creek jumping near Brisbane and exploring Fraser Island."
   },
   {
@@ -490,6 +528,7 @@
     "lng": 103.85,
     "precision": "area",
     "theme": "travel",
+    "activities": ["cities"],
     "summary": "Her parents join the trip in Asia: a whistle-stop two nights in Singapore, then on to Bali for Nyepi Day and family time."
   },
   {
@@ -526,6 +565,7 @@
     "lng": 99.13,
     "precision": "exact",
     "theme": "travel",
+    "activities": ["roadtrips"],
     "summary": "A 98km scooter loop out of Chiang Mai through rice fields to Bua Thong waterfalls, and across the Mae Kuang Dam on a motorcycle ferry."
   },
   {
@@ -550,6 +590,7 @@
     "lng": 81.046,
     "precision": "exact",
     "theme": "travel",
+    "activities": ["hiking"],
     "summary": "Leaving busy Weligama for Ella in hill country and a sunset hike up Little Adam's Peak through tea plantations."
   },
   {
@@ -562,6 +603,7 @@
     "lng": 80.432,
     "precision": "exact",
     "theme": "water",
+    "activities": ["surfing"],
     "summary": "The first stop of their big trip: the laid-back fishing and surf town of Weligama. Yoga, eat, surf, repeat."
   },
   {
@@ -574,6 +616,7 @@
     "lng": 55.274,
     "precision": "exact",
     "theme": "travel",
+    "activities": ["cities"],
     "summary": "Dubai, 3–7 January 2018, in pictures. The first stop of six months' travel."
   },
   {
@@ -586,6 +629,7 @@
     "lng": -5.1,
     "precision": "area",
     "theme": "travel",
+    "activities": ["roadtrips", "hiking", "stays"],
     "summary": "A budget UK road trip after Bath: a shepherd's hut in Cumbria, Glasgow's design scene, hiking the Lost Valley in Glencoe and a croft stay at Lochearnhead."
   },
   {
@@ -598,6 +642,7 @@
     "lng": -2.359,
     "precision": "exact",
     "theme": "travel",
+    "activities": ["cities"],
     "summary": "A UK holiday in Bath, one of her favourite places: a Georgian Airbnb, the Abbey, gardens and great food."
   },
   {
@@ -610,6 +655,7 @@
     "lng": -1.83,
     "precision": "approx",
     "theme": "travel",
+    "activities": ["hiking"],
     "summary": "Walking in the Cotswolds, in pictures."
   },
   {
@@ -634,6 +680,7 @@
     "lng": -0.29,
     "precision": "exact",
     "theme": "travel",
+    "activities": ["swimming"],
     "summary": "Escaping the city for a weekend at the family holiday home in Filey: quirky Scarborough, sunny beach walks and a spontaneous sea dip."
   },
   {
@@ -658,6 +705,7 @@
     "lng": 6.58,
     "precision": "exact",
     "theme": "travel",
+    "activities": ["skiing"],
     "summary": "A ski trip to Val Thorens, Europe's highest ski resort: their first chalet experience and why VT keeps winning 'world's best ski resort'."
   },
   {
@@ -670,6 +718,7 @@
     "lng": 12.568,
     "precision": "exact",
     "theme": "travel",
+    "activities": ["cities"],
     "summary": "A weekend in Copenhagen, in pictures."
   },
   {
@@ -695,6 +744,7 @@
     "precision": "area",
     "theme": "travel",
     "itinerary": true,
+    "activities": ["hiking", "cities"],
     "summary": "A detailed two-week Vietnam itinerary: Hanoi, sleeper trains to Sapa and Fansipan, Halong Bay and Cat Ba, then down to Hoi An and beyond."
   },
   {
@@ -707,6 +757,7 @@
     "lng": -2.33,
     "precision": "area",
     "theme": "travel",
+    "activities": ["stays"],
     "summary": "A night in a remote shepherd's hut at Wild Northumbrian glamping, where England felt like true wilderness."
   },
   {
@@ -719,6 +770,7 @@
     "lng": -2.29,
     "precision": "exact",
     "theme": "water",
+    "activities": ["paddleboarding"],
     "summary": "Trying the new craze of stand-up paddleboard yoga on the water at Salford Quays."
   },
   {

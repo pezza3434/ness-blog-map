@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ness' blog, mapped</title>
-<meta name="description" content="An interactive world map of the travel and water posts on a personal blog. Each post is a coloured pin; click one to see a photo, a short summary and a link to the full post. A side list lets you search, filter by theme and year, and fly between posts, like a travel journal pinned to an atlas.">
+<meta name="description" content="An interactive world map of the travel and water posts on a personal blog. Each post is a coloured pin; click one to see a photo, a short summary and a link to the full post. A side list lets you search, filter by theme and activity, and fly between posts, like a travel journal pinned to an atlas.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ness' bit of everything">
 <meta property="og:title" content="Ness' bit of everything, mapped">
@@ -28,11 +28,11 @@
 <p class="sub"><span id="count">61</span> posts from <a href="https://vanessadyson.com/">vanessadyson.com</a>, <span id="span">2015 to 2026</span>. Click a pin for the story.</p>
 </div>
 <div class="ctl">
-<input type="search" id="q" placeholder="Search places, titles, stories…" aria-label="Search posts">
+<input type="search" id="q" placeholder="Search hiking, Norway, boats…" aria-label="Search posts">
 <div class="chips" id="chips"></div>
 <div>
-<div class="years" id="years"></div>
-<div class="ylab"><span>Posts per year: tap to filter</span><button id="allyrs" type="button">All years</button></div>
+<div class="acth"><h2>What interests you?</h2><button id="allacts" type="button" hidden>Show all</button></div>
+<div class="acts" id="acts"></div>
 </div>
 </div>
 <div class="list" id="list"></div>

@@ -27,13 +27,19 @@ input[type=search]:focus-visible,button:focus-visible,a:focus-visible{outline:2p
 .chip b{font-weight:500;color:var(--mute)}
 .chip[aria-pressed=false]{opacity:.45}
 .chip[aria-pressed=false] i{background:transparent;box-shadow:inset 0 0 0 2px var(--c)}
-.years{display:grid;grid-template-columns:repeat(var(--years,12),minmax(0,1fr));gap:3px;align-items:end;height:58px}
-.yr{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;border:0;background:none;padding:0;cursor:pointer;color:var(--mute);font:11px Inter,sans-serif;gap:3px}
-.yr span{display:block;width:100%;border-radius:3px 3px 0 0;background:var(--ink);opacity:.8}
-.yr[aria-pressed=false] span{opacity:.15}
-.yr:hover span{opacity:1}
-.ylab{display:flex;justify-content:space-between;font-size:12px;color:var(--mute)}
-.ylab button{border:0;background:none;color:var(--water);font:500 12px Inter,sans-serif;cursor:pointer;padding:0}
+.acth{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
+.acth h2{margin:0;font:600 14px Inter,sans-serif}
+.acth button{border:0;background:none;color:var(--water);font:500 12px Inter,sans-serif;cursor:pointer;padding:0}
+.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.act{display:flex;align-items:center;gap:8px;min-height:36px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:500 13px Inter,sans-serif;text-align:left;cursor:pointer}
+.act svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.act span{flex:1}
+.act b{font-weight:500;color:var(--mute)}
+.act:hover{background:var(--soft)}
+.act.none{opacity:.45}
+.act.hit{border-color:var(--ink);background:var(--soft)}
+.act[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.act[aria-pressed=true] b{color:inherit}
 .list{flex:1;overflow-y:auto;padding:6px 8px 20px}
 .item{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;width:100%;padding:8px 12px;border:0;border-radius:12px;background:none;color:inherit;text-align:left;cursor:pointer;font:inherit}
 .item:hover,.item.on{background:var(--soft)}
