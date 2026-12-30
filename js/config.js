@@ -5,9 +5,9 @@ export const MAP_ID = "d2c86edbb3485ea6dc93d15b";
 
 // A post's `theme` is travel or water. Posts marked `itinerary` also appear under Itineraries.
 export const THEMES = {
-  travel: { name: "Trips & Adventures", color: "var(--trip)", hex: "#ef4b3a" },
+  travel: { name: "Trips & Adventures", color: "var(--trip)", hex: "#1b7f45" },
   water: { name: "On the water", color: "var(--water)", hex: "#1662d6" },
-  itinerary: { name: "Itineraries", color: "var(--itinerary)", hex: "#d23f8c" },
+  itinerary: { name: "Itineraries", color: "var(--itinerary)", hex: "#d92d2a" },
 };
 
 // Shown on the card when a pin isn't an exact spot.
